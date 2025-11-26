@@ -1,0 +1,21 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/accessories/page": "/accessories",
+  "/admin/login/page": "/admin/login",
+  "/admin/page": "/admin",
+  "/audio/page": "/audio",
+  "/cart/page": "/cart",
+  "/checkout/page": "/checkout",
+  "/contact/page": "/contact",
+  "/cookie-policy/page": "/cookie-policy",
+  "/faq/page": "/faq",
+  "/page": "/",
+  "/privacy-policy/page": "/privacy-policy",
+  "/products/[id]/page": "/products/[id]",
+  "/products/page": "/products",
+  "/returns/page": "/returns",
+  "/shipping/page": "/shipping",
+  "/terms-of-service/page": "/terms-of-service",
+  "/wearables/page": "/wearables"
+}
